@@ -1,6 +1,6 @@
 
 ### separate module for basic image operation
-  
+
   - scale
   - rotate
   - crop
